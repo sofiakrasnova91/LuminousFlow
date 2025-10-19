@@ -1,0 +1,2 @@
+# LuminousFlow
+A lightweight AI-powered visualization engine that transforms data streams into glowing, interactive art forms. Built for creatives and developers who love blending code, motion, and light
